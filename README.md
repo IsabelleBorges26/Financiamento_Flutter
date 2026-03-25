@@ -6,6 +6,11 @@ O usuário informa valor, taxa de juros, número de parcelas e taxas adicionais,
 
 ---
 
+## 🎨 Protótipo no Figma
+[Clique para ver!](https://www.figma.com/proto/DwF3Kvk0Cq7ghudOtKItHJ/Untitled?node-id=1-2)
+
+---
+
 ## 📸 Prints das telas
 
 <table align="center">
