@@ -17,8 +17,8 @@ class Home extends StatelessWidget {
         child: Center(
           child: ElevatedButton(
             style: ElevatedButton.styleFrom(
-              backgroundColor: Color(0xFFB3E5FC), // azul claro
-              foregroundColor: Color(0xFF0D47A1), // azul escuro (texto)
+              backgroundColor: Color(0xFFB3E5FC), 
+              foregroundColor: Color(0xFF0D47A1), 
               padding: EdgeInsets.symmetric(horizontal: 40, vertical: 18),
               textStyle: TextStyle(fontSize: 18),
               shape: RoundedRectangleBorder(
